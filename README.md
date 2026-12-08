@@ -65,7 +65,7 @@ nvm install 20.2.0
  - Then you will be able to switch between node versions:
 ```
 nvm use 10.22.1
-node -v // will show v10.22.1 
+node -v # will show v10.22.1 
 nvm use 20.2.0
 node -v // will show v20.2.0
 ```
@@ -74,7 +74,7 @@ As this project has a .nvmrc file you can call `nvm install` and `nvm use` witho
 ```
 // being anywhere inside this project
 nvm install
-node -v // will show v10.22.1
+node -v # will show v10.22.1
 ```
 
 
